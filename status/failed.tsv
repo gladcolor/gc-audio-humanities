@@ -1,2 +1,36 @@
 lang	key	lesson	tries	error	date
+en	019088b4	china/population-resources	0	needs splitting at the source (452 characters exceeds the 450-character limit)	2026-12-03 23:48:20
+en	2d7602a5	china/population-resources	0	needs splitting at the source (460 characters exceeds the 450-character limit)	2026-12-03 23:51:47
+en	306b62f3	china/population-resources	0	needs splitting at the source (459 characters exceeds the 450-character limit)	2026-12-03 23:51:47
+en	311d5c0e	china/population-resources	0	needs splitting at the source (458 characters exceeds the 450-character limit)	2026-12-03 23:51:47
+en	3e1053b5	china/population-resources	0	needs splitting at the source (453 characters exceeds the 450-character limit)	2026-12-03 23:51:47
+en	4fc88656	china/population-resources	0	needs splitting at the source (461 characters exceeds the 450-character limit)	2026-12-03 23:52:13
+en	602e2151	china/population-resources	0	needs splitting at the source (673 characters exceeds the 450-character limit)	2026-12-03 23:53:47
+en	6c29bbec	china/population-resources	0	needs splitting at the source (473 characters exceeds the 450-character limit)	2026-12-03 18:57:33
+en	8429d50e	china/population-resources	0	needs splitting at the source (707 characters exceeds the 450-character limit)	2026-12-03 18:57:33
+en	888a0513	china/population-resources	0	needs splitting at the source (521 characters exceeds the 450-character limit)	2026-12-03 23:53:47
+en	89437b55	china/population-resources	0	needs splitting at the source (571 characters exceeds the 450-character limit)	2026-12-03 18:57:33
+en	a30729fd	china/population-resources	0	needs splitting at the source (456 characters exceeds the 450-character limit)	2026-12-03 23:53:47
+en	a32090e1	china/population-resources	0	needs splitting at the source (464 characters exceeds the 450-character limit)	2026-12-03 23:53:47
+en	a95d13e9	china/population-resources	0	needs splitting at the source (650 characters exceeds the 450-character limit)	2026-12-03 23:53:47
+en	aa0e8668	china/population-resources	0	needs splitting at the source (460 characters exceeds the 450-character limit)	2026-12-03 23:53:47
+en	ac9f2947	china/population-resources	0	needs splitting at the source (452 characters exceeds the 450-character limit)	2026-12-03 23:53:47
+en	b5b5494f	china/population-resources	0	needs splitting at the source (455 characters exceeds the 450-character limit)	2026-12-03 23:55:17
+en	b7e86f50	china/population-resources	0	needs splitting at the source (460 characters exceeds the 450-character limit)	2026-12-03 23:55:17
+en	c25df09f	china/population-resources	0	needs splitting at the source (610 characters exceeds the 450-character limit)	2026-12-03 18:59:12
+en	c4830b5a	china/population-resources	0	needs splitting at the source (567 characters exceeds the 450-character limit)	2026-12-03 23:55:17
+en	ca314f7b	china/population-resources	0	needs splitting at the source (715 characters exceeds the 450-character limit)	2026-12-03 23:55:17
+en	5a7e12d5	china/silk-road-explorers	0	needs splitting at the source (745 characters exceeds the 450-character limit)	2026-12-04 00:26:47
+en	5aba4455	china/silk-road-explorers	0	needs splitting at the source (854 characters exceeds the 450-character limit)	2026-12-04 00:26:47
+en	74591eab	china/silk-road-explorers	0	needs splitting at the source (812 characters exceeds the 450-character limit)	2026-12-04 00:26:47
+en	c60709b4	china/silk-road-explorers	0	needs splitting at the source (680 characters exceeds the 450-character limit)	2026-12-04 00:26:47
 zh	c8432bac	china/terrain	4	no usable recording after 5 tries (runs to the cap / odd length - check the text)	2026-11-20 04:31:52
+en	ff2db837	geography/world-religions	0	needs splitting at the source (771 characters exceeds the 450-character limit)	2026-12-04 00:36:46
+en	2b95c19f	georgia/ga-reconstruction	0	needs splitting at the source (508 characters exceeds the 450-character limit)	2026-12-04 00:51:26
+en	82ddc3b1	georgia/ga-reconstruction	0	needs splitting at the source (511 characters exceeds the 450-character limit)	2026-12-04 00:51:39
+en	a7b23a03	georgia/ga-reconstruction	0	needs splitting at the source (471 characters exceeds the 450-character limit)	2026-12-04 00:51:39
+en	15e6e6ac	ushistory/us-constitution	0	needs splitting at the source (517 characters exceeds the 450-character limit)	2026-12-04 01:01:07
+en	580fc83a	ushistory/us-constitution	0	needs splitting at the source (470 characters exceeds the 450-character limit)	2026-12-04 01:05:46
+en	a66a3910	ushistory/us-constitution	0	needs splitting at the source (475 characters exceeds the 450-character limit)	2026-12-04 01:10:16
+en	49bca9bf	worldhistory/wh-first-civilizations	0	needs splitting at the source (553 characters exceeds the 450-character limit)	2026-12-04 01:21:34
+en	8d49c016	worldhistory/wh-first-civilizations	0	needs splitting at the source (498 characters exceeds the 450-character limit)	2026-12-04 01:21:51
